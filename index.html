@@ -2,7 +2,7 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <title>3D Image Example</title>
+  <title>Interior Design Room</title>
   <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
 </head>
 
@@ -10,20 +10,94 @@
 <a-scene>
 
   <!-- Sky -->
-  <a-sky src="img_1.jpg"></a-sky>
+  <a-sky color="#ECECEC"></a-sky>
 
-  <!-- Ground -->
-  <a-plane position="0 -1 -4" rotation="-90 0 0"
-           width="10" height="10" color="#7BC8A4"></a-plane>
+  <!-- Floor -->
+  <a-plane position="0 0 -4"
+           rotation="-90 0 0"
+           width="12"
+           height="12"
+           color="#c2b280">
+  </a-plane>
 
-  <!-- 3D Image -->
-  <a-image
-      src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Fronalpstock_big.jpg"
-      position="0 2 -5"
-      width="4"
-      height="2.5"
-      rotation="0 0 0">
-  </a-image>
+  <!-- Back Wall -->
+  <a-plane position="0 3 -10"
+           width="12"
+           height="6"
+           color="#f5f5f5">
+  </a-plane>
+
+  <!-- Left Wall -->
+  <a-plane position="-6 3 -4"
+           rotation="0 90 0"
+           width="12"
+           height="6"
+           color="#e6e6e6">
+  </a-plane>
+
+  <!-- Right Wall -->
+  <a-plane position="6 3 -4"
+           rotation="0 -90 0"
+           width="12"
+           height="6"
+           color="#e6e6e6">
+  </a-plane>
+
+  <!-- Sofa -->
+  <a-box position="0 0.6 -6"
+         width="3"
+         height="1"
+         depth="1"
+         color="#8B4513">
+  </a-box>
+
+  <!-- Sofa Back -->
+  <a-box position="0 1.2 -6.5"
+         width="3"
+         height="1"
+         depth="0.3"
+         color="#8B4513">
+  </a-box>
+
+  <!-- Coffee Table -->
+  <a-box position="0 0.4 -4"
+         width="1.5"
+         height="0.2"
+         depth="1"
+         color="#654321">
+  </a-box>
+
+  <!-- Table Legs -->
+  <a-cylinder position="-0.6 0.2 -3.6" radius="0.05" height="0.4" color="#333"></a-cylinder>
+  <a-cylinder position="0.6 0.2 -3.6" radius="0.05" height="0.4" color="#333"></a-cylinder>
+  <a-cylinder position="-0.6 0.2 -4.4" radius="0.05" height="0.4" color="#333"></a-cylinder>
+  <a-cylinder position="0.6 0.2 -4.4" radius="0.05" height="0.4" color="#333"></a-cylinder>
+
+  <!-- TV Stand -->
+  <a-box position="3 0.6 -9"
+         width="2"
+         height="1"
+         depth="0.5"
+         color="#444">
+  </a-box>
+
+  <!-- TV -->
+  <a-plane position="3 2 -9"
+           width="2"
+           height="1.2"
+           color="black">
+  </a-plane>
+
+  <!-- Ceiling Light -->
+  <a-sphere position="0 4 -5"
+            radius="0.3"
+            color="#ffffcc">
+  </a-sphere>
+
+  <a-light type="point"
+           position="0 4 -5"
+           intensity="1.2">
+  </a-light>
 
 </a-scene>
 </body>
