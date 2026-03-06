@@ -9,6 +9,9 @@
 <body>
 <a-scene>
 
+  <!-- Ambient light for overall brightness -->
+  <a-light type="ambient" color="#ffffff" intensity="1.5"></a-light>
+
   <!-- Sky -->
   <a-sky color="#ECECEC"></a-sky>
 
@@ -88,15 +91,17 @@
            color="black">
   </a-plane>
 
-  <!-- Ceiling Light -->
+  <!-- Ceiling Light Object -->
   <a-sphere position="0 4 -5"
             radius="0.3"
             color="#ffffcc">
   </a-sphere>
 
+  <!-- Brighter Point Light -->
   <a-light type="point"
            position="0 4 -5"
-           intensity="1.2">
+           intensity="4"
+           color="#ffffff">
   </a-light>
 
 </a-scene>
